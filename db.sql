@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS payroll_db;
+USE payroll_db;
+
+CREATE TABLE IF NOT EXISTS employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    position VARCHAR(100),
+    base_salary DECIMAL(10,2) DEFAULT 0,
+    bonus DECIMAL(10,2) DEFAULT 0,
+    deductions DECIMAL(10,2) DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
